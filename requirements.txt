@@ -1,0 +1,13 @@
+accelerate>=0.25
+datasets>=2.14
+numpy>=1.24
+openai>=1.30
+pandas>=2.0
+pyarrow>=14
+torch>=2.1
+tqdm>=4.65
+transformers>=4.41
+absl-py>=1.4
+immutabledict>=4.0
+langdetect>=1.0.9
+nltk>=3.8

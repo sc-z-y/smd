@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smd"
+version = "0.1.0"
+description = "Seeded Margin Decoding (SMD): quality-preserving semantic diversity for language models"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "transformers",
+    "datasets",
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "tqdm",
+]
+
+[tool.setuptools.packages.find]
+include = ["smd*"]

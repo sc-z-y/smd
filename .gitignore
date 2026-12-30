@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Local runs and datasets
+runs/
+outputs/
+data/
+*.jsonl
+*.parquet
+*.log
+.DS_Store
